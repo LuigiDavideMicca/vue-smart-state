@@ -1,6 +1,6 @@
 {
   "name": "vue-smart-state",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "A type-safe, reactive, persistent and cross-tab synced useState composable for Vue 3 — with TTL, versioned migrations, schema validation, a reactive storage key and cookie storage the server can read for flash-free SSR. Zero dependencies, ~3.8 kB.",
   "type": "module",
   "main": "./dist/index.cjs",
